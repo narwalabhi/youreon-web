@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.taprigames.youreon",
+      "sha256_cert_fingerprints": [
+        "82:B2:CA:0F:63:0D:E2:9F:5B:34:D9:4C:B7:47:28:9C:3C:56:81:88:37:AE:B6:5D:BF:1E:49:33:53:5A:37:15"
+      ]
+    }
+  }
+]
